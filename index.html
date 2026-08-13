@@ -1854,6 +1854,18 @@
             // COURSES = môn; SUBJECTS = từng đề/bank — tiến độ lưu theo subjectId
             // =============================================================================
             const COURSES = {
+                wdu: {
+                    id: "wdu",
+                    name: "WDU",
+                    subtitle: "UX Design",
+                    icon: "fa-pen-ruler",
+                    iconColor: "text-rose-500",
+                    cardBorder: "border-rose-200",
+                    cardHover: "hover:border-rose-300",
+                    cardIconBg: "bg-rose-50",
+                    cardIconColor: "text-rose-500",
+                    bankIds: ["wdu"],
+                },
                 swt: {
                     id: "swt",
                     name: "SWT",
@@ -1966,6 +1978,21 @@
                     cardIconBg: "bg-emerald-50",
                     cardIconColor: "text-emerald-500",
                     questionCount: 300,
+                    keywordsEnabled: true,
+                },
+                wdu: {
+                    id: "wdu",
+                    name: "WDU",
+                    titleLines: ["ĐƯỜNG LÊN ĐỈNH", "WDU"],
+                    icon: "fa-pen-ruler",
+                    iconColor: "text-rose-500",
+                    borderColor: "border-rose-50",
+                    gradient: "from-rose-600 via-pink-500 to-fuchsia-500",
+                    cardBorder: "border-rose-200",
+                    cardHover: "hover:border-rose-300",
+                    cardIconBg: "bg-rose-50",
+                    cardIconColor: "text-rose-500",
+                    questionCount: 247,
                     keywordsEnabled: true,
                 },
             };
