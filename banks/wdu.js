@@ -12,7 +12,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Ambiguous or leading questions",
-                "keywords": "Q: UX survey error source | A: ambiguous · leading questions"
+                "keywords": "Q: common source of error in UX surveys | A: Ambiguous or leading questions"
         },
         {
                 "id": 2,
@@ -25,7 +25,7 @@
                 ],
                 "answer": 1,
                 "explanation": "To identify areas where users encounter difficulties",
-                "keywords": "Q: user test data analysis goal | A: identify areas · users encounter difficulties"
+                "keywords": "Q: primary goal when analyzing data from user | A: To identify areas where users encounter difficulties"
         },
         {
                 "id": 3,
@@ -38,7 +38,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Ability to test core user tasks",
-                "keywords": "Q: low-fidelity prototype evaluation criterion | A: ability to test · core user tasks"
+                "keywords": "Q: key criterion when evaluating low-fidelity prototypes | A: Ability to test core user tasks"
         },
         {
                 "id": 4,
@@ -51,7 +51,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Participants behaving unnaturally due to being observed",
-                "keywords": "Q: in-situ observation challenge | A: participants behaving unnaturally · due to being observed"
+                "keywords": "Q: common challenge when conducting in-situ observations | A: Participants behaving unnaturally due to being observed"
         },
         {
                 "id": 5,
@@ -64,7 +64,7 @@
                 ],
                 "answer": 0,
                 "explanation": "The number of pages visited during a single user session",
-                "keywords": "Q: page depth definition | A: number of pages visited · single user session"
+                "keywords": "Q: \"page depth\" in website analytics | A: The number of pages visited during a"
         },
         {
                 "id": 6,
@@ -77,7 +77,7 @@
                 ],
                 "answer": 1,
                 "explanation": "To review a UI using Nielsen's 10 heuristics",
-                "keywords": "Q: Heuristic Evaluation primary focus | A: review UI · Nielsen's 10 heuristics"
+                "keywords": "Q: primary focus of Heuristic Evaluation | A: To review a UI using Nielsen's 10"
         },
         {
                 "id": 7,
@@ -90,7 +90,7 @@
                 ],
                 "answer": 1,
                 "explanation": "To summarize the common theme or issue represented by the notes in the cluster",
-                "keywords": "Q: affinity wall cluster labeling | A: summarize common theme · represented by notes"
+                "keywords": "Q: goal of labeling clusters in the affinity | A: To summarize the common theme or issue"
         },
         {
                 "id": 8,
@@ -103,7 +103,7 @@
                 ],
                 "answer": 2,
                 "explanation": "To understand user needs and behaviors",
-                "keywords": "Q: UX research user interviews purpose | A: understand user needs · behaviors"
+                "keywords": "Q: primary purpose of conducting user interviews in | A: To understand user needs and behaviors"
         },
         {
                 "id": 9,
@@ -116,7 +116,7 @@
                 ],
                 "answer": 1,
                 "explanation": "The difficulty in understanding the actions required to achieve a goal",
-                "keywords": "Q: Gulf of Execution definition | A: difficulty in understanding · actions required · achieve goal"
+                "keywords": "Q: gulf of Execution refer to | A: The difficulty in understanding the actions required"
         },
         {
                 "id": 10,
@@ -129,7 +129,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Stimulates creativity and diverse perspectives",
-                "keywords": "Q: brainstorming benefits | A: stimulates creativity · diverse perspectives"
+                "keywords": "Q: benefits of brainstorming in group ideation | A: Stimulates creativity and diverse perspectives"
         },
         {
                 "id": 11,
@@ -142,7 +142,7 @@
                 ],
                 "answer": 0,
                 "explanation": "User interviews · Surveys",
-                "keywords": "Q: user needs gathering methods | A: user interviews · surveys",
+                "keywords": "Q: methods are effective for gathering user needs (Select all that apply) | A: User interviews",
                 "answers": [
                         0,
                         1
@@ -159,7 +159,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Offer incentives, clear opt-outs",
-                "keywords": "Q: boost survey response rates | A: offer incentives · clear opt-outs"
+                "keywords": "Q: what method would you develop to boost | A: Offer incentives, clear opt-outs"
         },
         {
                 "id": 13,
@@ -172,7 +172,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Probability sampling",
-                "keywords": "Q: minimize bias sampling method | A: probability sampling"
+                "keywords": "Q: which sampling method should be used when | A: Probability sampling"
         },
         {
                 "id": 14,
@@ -185,7 +185,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Do screens contain the right functional components?",
-                "keywords": "Q: wireframes feedback limitation | A: right functional components"
+                "keywords": "Q: not a question that can be answered | A: Do screens contain the right functional components?"
         },
         {
                 "id": 15,
@@ -198,7 +198,7 @@
                 ],
                 "answer": 0,
                 "explanation": "A fictional character representing a user type",
-                "keywords": "Q: persona definition | A: fictional character · representing user type"
+                "keywords": "Q: a \"persona\" in UX design | A: A fictional character representing a user type"
         },
         {
                 "id": 16,
@@ -211,7 +211,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Figma",
-                "keywords": "Q: wireframe creation tool | A: Figma"
+                "keywords": "Q: an example of a tool commonly used | A: Figma"
         },
         {
                 "id": 17,
@@ -225,7 +225,7 @@
                 ],
                 "answer": 4,
                 "explanation": "All options on this list except GPS",
-                "keywords": "Q: user-entered inputs types | A: all options · except GPS"
+                "keywords": "Q: types of user-entered inputs | A: All options on this list except GPS"
         },
         {
                 "id": 18,
@@ -238,7 +238,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Accepting that there isn't a single correct method for taking notes.",
-                "keywords": "Q: note-taking approach | A: no single correct method · taking notes"
+                "keywords": "Q: the correct approach to note-taking | A: Accepting that there isn't a single correct"
         },
         {
                 "id": 19,
@@ -251,7 +251,7 @@
                 ],
                 "answer": 0,
                 "explanation": "A fully functional product",
-                "keywords": "Q: low-fidelity prototype description | A: fully functional product"
+                "keywords": "Q: a low-fidelity prototype | A: A fully functional product"
         },
         {
                 "id": 20,
@@ -264,7 +264,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Oppose it, as heuristic evaluation is faster and finds different issues",
-                "keywords": "Q: bypass heuristic evaluation assessment | A: oppose it · faster · finds different issues"
+                "keywords": "Q: a team proposes bypassing heuristic evaluation and | A: Oppose it · as heuristic evaluation is faster and finds different issues"
         },
         {
                 "id": 21,
@@ -277,7 +277,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Diary studies",
-                "keywords": "Q: remote research method | A: diary studies"
+                "keywords": "Q: besides usability testing, what is another research | A: Diary studies"
         },
         {
                 "id": 22,
@@ -290,7 +290,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Understanding user behavior in their natural environment",
-                "keywords": "Q: in-situ observation usefulness | A: user behavior · natural environment"
+                "keywords": "Q: in-situ observation is particularly useful for | A: Understanding user behavior in their natural environment"
         },
         {
                 "id": 23,
@@ -303,7 +303,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Identify potential design flaws · Improves user satisfaction",
-                "keywords": "Q: early usability testing benefits | A: identify design flaws · improves user satisfaction",
+                "keywords": "Q: select all the benefits of conducting usability (Select all that apply) | A: Identify potential design flaws",
                 "answers": [
                         0,
                         2
@@ -318,7 +318,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: solo designer lo-fi test | A: True"
+                "keywords": "Q: a single designer can usually conduct a | A: True"
         },
         {
                 "id": 25,
@@ -329,7 +329,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: wireframes test concepts | A: True"
+                "keywords": "Q: wireframes can test design concepts, as well | A: True"
         },
         {
                 "id": 26,
@@ -340,7 +340,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: alternative solutions creation | A: True"
+                "keywords": "Q: creation of many alternative solutions increases the | A: True"
         },
         {
                 "id": 27,
@@ -351,7 +351,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: prototype before development | A: True"
+                "keywords": "Q: designers prototype to test their design ideas | A: True"
         },
         {
                 "id": 28,
@@ -362,7 +362,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: information granularity input design | A: True"
+                "keywords": "Q: granularity of the needed information is an | A: True"
         },
         {
                 "id": 29,
@@ -373,7 +373,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: mode changes system behavior | A: True"
+                "keywords": "Q: mode can change how multiple aspects of | A: True"
         },
         {
                 "id": 30,
@@ -384,7 +384,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: simple interactive prototype tools | A: True"
+                "keywords": "Q: it's possible to create a useful, functional | A: True"
         },
         {
                 "id": 31,
@@ -395,7 +395,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: fail early and often goal | A: True"
+                "keywords": "Q: one of your goals in designing products | A: True"
         },
         {
                 "id": 32,
@@ -406,7 +406,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: Push output delivery timing | A: True"
+                "keywords": "Q: \"Push\" output can time information delivery for | A: True"
         },
         {
                 "id": 33,
@@ -417,7 +417,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: Pull output user control | A: True"
+                "keywords": "Q: \"Pull\" output gives user high level of | A: True"
         },
         {
                 "id": 34,
@@ -428,7 +428,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: semi-structured interview definition | A: pre-determined questions · open-ended probing"
+                "keywords": "Q: problem scoping is a fundamental part of | A: True"
         },
         {
                 "id": 35,
@@ -439,7 +439,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: user-centered design focus | A: user needs · throughout design process"
+                "keywords": "Q: sketching is used both for generating and | A: True"
         },
         {
                 "id": 36,
@@ -450,7 +450,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: usability testing purpose | A: evaluate product · testing with users"
+                "keywords": "Q: scenarios help designers reflect on user needs, | A: True"
         },
         {
                 "id": 37,
@@ -461,7 +461,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: think-aloud protocol | A: verbalize thoughts · during task execution"
+                "keywords": "Q: technical determinists believe that sometimes the properties | A: True"
         },
         {
                 "id": 38,
@@ -472,7 +472,7 @@
                 ],
                 "answer": 0,
                 "explanation": "True",
-                "keywords": "Q: visual hierarchy purpose | A: arrange elements · indicate importance"
+                "keywords": "Q: baseline statistics such as task completion rate, | A: True"
         },
         {
                 "id": 39,
@@ -483,7 +483,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: formative vs summative evaluation | A: during development vs finished product"
+                "keywords": "Q: when sketching to come up with different | A: False"
         },
         {
                 "id": 40,
@@ -494,7 +494,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: card sorting technique | A: organize information · user mental models"
+                "keywords": "Q: affordances of user interface don't have much | A: False"
         },
         {
                 "id": 41,
@@ -505,7 +505,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: Nielsen aesthetic minimalist design | A: remove unnecessary elements · reduce cognitive load"
+                "keywords": "Q: although there are different types of input, | A: False"
         },
         {
                 "id": 42,
@@ -516,7 +516,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: cognitive walkthrough focus | A: learnability · first-time users"
+                "keywords": "Q: bill Buxton states that all design is | A: False"
         },
         {
                 "id": 43,
@@ -527,7 +527,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: A/B testing definition | A: compare two versions · determine better performance"
+                "keywords": "Q: designers should aim to generate about half | A: False"
         },
         {
                 "id": 44,
@@ -538,7 +538,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: mental model definition | A: user's belief · how system works"
+                "keywords": "Q: designers usually solve the exact design problem | A: False"
         },
         {
                 "id": 45,
@@ -549,7 +549,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: accessibility in UX design | A: usable by people · with disabilities"
+                "keywords": "Q: designers conduct formative research using a single, | A: False"
         },
         {
                 "id": 46,
@@ -560,7 +560,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: primary persona definition | A: main target user · design focus"
+                "keywords": "Q: excellent drawing skills are needed to create | A: False"
         },
         {
                 "id": 47,
@@ -571,7 +571,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: user journey map | A: visual representation · user experience over time"
+                "keywords": "Q: formal research methods are always preferable to | A: False"
         },
         {
                 "id": 48,
@@ -582,7 +582,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: Likert scale in surveys | A: measure attitudes · rating scale"
+                "keywords": "Q: you should always include a pre-test questionnaire | A: False"
         },
         {
                 "id": 49,
@@ -593,7 +593,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: heuristic evaluation evaluator count | A: 3 to 5 evaluators · find most issues"
+                "keywords": "Q: in order to have a mental model | A: False"
         },
         {
                 "id": 50,
@@ -604,7 +604,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: affordance definition | A: perceived properties · suggest how to use"
+                "keywords": "Q: in UX, \"Design\" is concerned only with | A: False"
         },
         {
                 "id": 51,
@@ -615,7 +615,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: micro-interaction purpose | A: single task feedback · enhance delight"
+                "keywords": "Q: ideation mostly happens at the start of | A: False"
         },
         {
                 "id": 52,
@@ -626,7 +626,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: quantitative UX metrics | A: task completion time · error rate"
+                "keywords": "Q: it is important to be good at | A: False"
         },
         {
                 "id": 53,
@@ -637,7 +637,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: qualitative UX research data | A: user feelings · thoughts · motivations"
+                "keywords": "Q: it's typically obvious which design solution, among | A: False"
         },
         {
                 "id": 54,
@@ -648,7 +648,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: information architecture definition | A: structural design · shared information environments"
+                "keywords": "Q: it doesn't matter whether you initially create | A: False"
         },
         {
                 "id": 55,
@@ -659,7 +659,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: tree testing method | A: evaluate findability · website hierarchy"
+                "keywords": "Q: personas are purely fictional characters | A: False"
         },
         {
                 "id": 56,
@@ -670,7 +670,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: first-click testing | A: examine first click · task success rate"
+                "keywords": "Q: the primary concern of design is to | A: False"
         },
         {
                 "id": 57,
@@ -681,7 +681,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: System Usability Scale SUS | A: 10-item questionnaire · usability score"
+                "keywords": "Q: the many new technological trends we discussed | A: False"
         },
         {
                 "id": 58,
@@ -692,7 +692,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: responsive design principle | A: adapts layout · various screen sizes"
+                "keywords": "Q: it is not the role of the | A: False"
         },
         {
                 "id": 59,
@@ -703,7 +703,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: dark patterns in UX | A: deceptive UI design · manipulate users"
+                "keywords": "Q: if you take good notes, there is | A: False"
         },
         {
                 "id": 60,
@@ -714,7 +714,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: context of use components | A: users · tasks · equipment · environment"
+                "keywords": "Q: \"User Experience\" only describes the experience that | A: False"
         },
         {
                 "id": 61,
@@ -725,7 +725,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: empathy map quadrants | A: says · thinks · does · feels"
+                "keywords": "Q: you have to be good at drawing | A: False"
         },
         {
                 "id": 62,
@@ -736,7 +736,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: task analysis purpose | A: understand user workflow · step-by-step"
+                "keywords": "Q: you need to have a degree in | A: False"
         },
         {
                 "id": 63,
@@ -747,7 +747,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: user flow diagram | A: path taken by user · complete a task"
+                "keywords": "Q: wizard of Oz prototypes are most useful | A: False"
         },
         {
                 "id": 64,
@@ -758,7 +758,7 @@
                 ],
                 "answer": 1,
                 "explanation": "False",
-                "keywords": "Q: Wizard of Oz testing | A: human simulates · system intelligence"
+                "keywords": "Q: while designers have to set defaults for | A: False"
         },
         {
                 "id": 65,
@@ -771,7 +771,7 @@
                 ],
                 "answer": 2,
                 "explanation": "They should be realistic",
-                "keywords": "Q: rapid prototyping cycle | A: quick iterations · build · test · refine"
+                "keywords": "Q: not a characteristic of low-fidelity prototypes | A: They should be realistic"
         },
         {
                 "id": 66,
@@ -784,7 +784,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Sampling Frame",
-                "keywords": "Q: Guerilla usability testing | A: quick informal testing · public locations"
+                "keywords": "Q: not a type of sampling | A: Sampling Frame"
         },
         {
                 "id": 67,
@@ -797,7 +797,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Dedicated only for conducting user tests",
-                "keywords": "Q: eye tracking heatmaps | A: visual attention hotspots · fixations"
+                "keywords": "Q: when choosing an environment to conduct a | A: Dedicated only for conducting user tests"
         },
         {
                 "id": 68,
@@ -811,7 +811,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Location",
-                "keywords": "Q: Fitts's Law principle | A: target size · distance · movement time"
+                "keywords": "Q: not an element of a typical scenario | A: Location"
         },
         {
                 "id": 69,
@@ -825,7 +825,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Concept Testing",
-                "keywords": "Q: Hick's Law principle | A: more choices · increases decision time"
+                "keywords": "Q: not a method one would use to | A: Concept Testing"
         },
         {
                 "id": 70,
@@ -838,7 +838,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Accuracy of information",
-                "keywords": "Q: Miller's Law capacity | A: 7 plus minus 2 · short-term memory"
+                "keywords": "Q: does NOT impact the likelihood that something | A: Accuracy of information"
         },
         {
                 "id": 71,
@@ -851,7 +851,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Number of questions you want to ask",
-                "keywords": "Q: Jakob's Law principle | A: users expect sites · work like other familiar sites"
+                "keywords": "Q: not important to consider when defining your | A: Number of questions you want to ask"
         },
         {
                 "id": 72,
@@ -864,7 +864,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Making the question sound scientific.",
-                "keywords": "Q: signifier definition | A: signals where action · should take place"
+                "keywords": "Q: not something you should consider while writing | A: Making the question sound scientific"
         },
         {
                 "id": 73,
@@ -877,7 +877,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Talk about what other participants have been saying.",
-                "keywords": "Q: feedback heuristic rule | A: keep users informed · timely feedback"
+                "keywords": "Q: should you NOT do when trying to | A: Talk about what other participants have been"
         },
         {
                 "id": 74,
@@ -890,7 +890,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Use vague quantifiers rather than specific metrics",
-                "keywords": "Q: error prevention design | A: prevent problems · before they occur"
+                "keywords": "Q: not a best practice when designing ordinal | A: Use vague quantifiers rather than specific metrics"
         },
         {
                 "id": 75,
@@ -903,7 +903,7 @@
                 ],
                 "answer": 0,
                 "explanation": "A social media site, like Twitter",
-                "keywords": "Q: recognition over recall | A: make options visible · minimize memory load"
+                "keywords": "Q: would NOT be an example of a | A: A social media site, like Twitter"
         },
         {
                 "id": 76,
@@ -916,7 +916,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Launch an exploratory survey to determine UX goals.",
-                "keywords": "Q: user control and freedom | A: clear emergency exit · undo · redo"
+                "keywords": "Q: not a way to match your UX | A: Launch an exploratory survey to determine UX"
         },
         {
                 "id": 77,
@@ -929,7 +929,7 @@
                 ],
                 "answer": 2,
                 "explanation": "How many other interview participants there are",
-                "keywords": "Q: consistency and standards | A: follow platform conventions · predictable behavior"
+                "keywords": "Q: topics are NOT a common part of | A: How many other interview participants there are"
         },
         {
                 "id": 78,
@@ -942,7 +942,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Response rates for Turkers",
-                "keywords": "Q: flexibility and efficiency | A: accelerators · customize frequent actions"
+                "keywords": "Q: not something to think about if you | A: Response rates for Turkers"
         },
         {
                 "id": 79,
@@ -955,7 +955,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Make the survey as short as possible",
-                "keywords": "Q: help and documentation | A: easy to search · concrete task steps"
+                "keywords": "Q: not a way to increase the perceived | A: Make the survey as short as possible"
         },
         {
                 "id": 80,
@@ -968,7 +968,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Use \"select all that apply\" responses rather than forced choices.",
-                "keywords": "Q: error recovery message | A: plain language · indicate problem · suggest solution"
+                "keywords": "Q: not a best practice in writing nominal | A: Use \"select all that apply\" responses rather"
         },
         {
                 "id": 81,
@@ -981,7 +981,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Emailing all students at a university based on a random sample of email addresses provided by the administration.",
-                "keywords": "Q: Double Diamond stages | A: discover · define · develop · deliver"
+                "keywords": "Q: not an example of convenience sampling | A: Emailing all students at a university based"
         },
         {
                 "id": 82,
@@ -994,7 +994,7 @@
                 ],
                 "answer": 2,
                 "explanation": "If you want to be able to conduct more complicated statistical analyses.",
-                "keywords": "Q: design thinking mindset | A: human-centered · iterative · experimental"
+                "keywords": "Q: not a reason you would want to | A: If you want to be able to"
         },
         {
                 "id": 83,
@@ -1007,7 +1007,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Asking people who use a site's shopping cart how they feel about that experience.",
-                "keywords": "Q: stakeholder interview purpose | A: business goals · technical constraints"
+                "keywords": "Q: not a way of reducing the burden | A: Asking people who use a site's shopping"
         },
         {
                 "id": 84,
@@ -1020,7 +1020,7 @@
                 ],
                 "answer": 1,
                 "explanation": "You can work out aspects of graphic design such as fonts and color schemes, which have the largest impact on user experience.",
-                "keywords": "Q: competitive analysis focus | A: competitor strengths · weaknesses · gaps"
+                "keywords": "Q: not an advantage of lo-fi prototyping | A: You can work out aspects of graphic design such as fonts and color schemes · which have the largest impact on user experience"
         },
         {
                 "id": 85,
@@ -1033,7 +1033,7 @@
                 ],
                 "answer": 0,
                 "explanation": "You should not know who the test participants are, and they should not know who you are.",
-                "keywords": "Q: focus group limitation | A: groupthink · dominant personalities"
+                "keywords": "Q: typically NOT TRUE of user testing | A: You should not know who the test participants are · and they should not know who you are"
         },
         {
                 "id": 86,
@@ -1046,7 +1046,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Expected purchase price",
-                "keywords": "Q: diary study duration | A: longitudinal research · over days or weeks"
+                "keywords": "Q: data types is typically not collected in | A: Expected purchase price"
         },
         {
                 "id": 87,
@@ -1059,7 +1059,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Establishing the sale price for a product",
-                "keywords": "Q: remote unmoderated testing | A: participants complete tasks · own time · without facilitator"
+                "keywords": "Q: not part of a typical UX design | A: Establishing the sale price for a product"
         },
         {
                 "id": 88,
@@ -1072,7 +1072,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Demographic questions like age, gender, and education level",
-                "keywords": "Q: usability benchmark metric | A: standard baseline · track improvements"
+                "keywords": "Q: would you typically not include in a | A: Demographic questions like age · gender · and education level"
         },
         {
                 "id": 89,
@@ -1085,7 +1085,7 @@
                 ],
                 "answer": 1,
                 "explanation": "proximity",
-                "keywords": "Q: Net Promoter Score NPS | A: likelihood to recommend · loyalty metric"
+                "keywords": "Q: not considered a primitive visual feature that | A: proximity"
         },
         {
                 "id": 90,
@@ -1098,7 +1098,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Socio-technical extraction.",
-                "keywords": "Q: Customer Effort Score CES | A: ease of interaction · resolving issues"
+                "keywords": "Q: not another name for the kind of | A: Socio-technical extraction"
         },
         {
                 "id": 91,
@@ -1111,7 +1111,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Coding of qualitative texts",
-                "keywords": "Q: high-fidelity prototype use | A: usability testing · stakeholder presentations"
+                "keywords": "Q: not one of the three things you | A: Coding of qualitative texts"
         },
         {
                 "id": 92,
@@ -1124,7 +1124,7 @@
                 ],
                 "answer": 1,
                 "explanation": "A few seconds",
-                "keywords": "Q: paper prototype advantage | A: rapid creation · low cost · early feedback"
+                "keywords": "Q: about how long does an item remain | A: A few seconds"
         },
         {
                 "id": 93,
@@ -1137,7 +1137,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Sketching",
-                "keywords": "Q: moodboard purpose | A: visual inspiration · tone · aesthetic direction"
+                "keywords": "Q: bill Buxton claims that sketching is not | A: Sketching"
         },
         {
                 "id": 94,
@@ -1150,7 +1150,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Defaults are easily changed.",
-                "keywords": "Q: style guide vs design system | A: visual rules vs reusable components · code standards"
+                "keywords": "Q: not a reason for designing good defaults | A: Defaults are easily changed"
         },
         {
                 "id": 95,
@@ -1163,7 +1163,7 @@
                 ],
                 "answer": 1,
                 "explanation": "The Think-Aloud Protocol",
-                "keywords": "Q: design sprint duration | A: 5-day structured process · validate ideas"
+                "keywords": "Q: in user testing, we generally ask test | A: The Think-Aloud Protocol"
         },
         {
                 "id": 96,
@@ -1176,7 +1176,7 @@
                 ],
                 "answer": 2,
                 "explanation": "It's best to do when the question asks for recall, not when asking for opinions.",
-                "keywords": "Q: service blueprint scope | A: frontstage · backstage processes · support systems"
+                "keywords": "Q: mOST true about offering a \"Don't Know\" | A: It's best to do when the question asks for recall · not when asking for opinions"
         },
         {
                 "id": 97,
@@ -1189,7 +1189,7 @@
                 ],
                 "answer": 0,
                 "explanation": "It can be hard to operationalize abstract concepts in a way that every respondent understands.",
-                "keywords": "Q: customer journey vs user journey | A: end-to-end brand experience vs specific product interaction"
+                "keywords": "Q: the MOST TRUE statement | A: It can be hard to operationalize abstract"
         },
         {
                 "id": 98,
@@ -1202,7 +1202,7 @@
                 ],
                 "answer": 3,
                 "explanation": "People use trust as a basis to make a cost/benefit guess on the value of a social exchange.",
-                "keywords": "Q: storytelling in UX | A: communicate user needs · build stakeholder empathy"
+                "keywords": "Q: the MOST TRUE about social exchange theory | A: People use trust as a basis to"
         },
         {
                 "id": 99,
@@ -1215,7 +1215,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Memory fades over time, and often doesn't capture routine actions.",
-                "keywords": "Q: accessibility contrast ratio WCAG AA | A: 4.5 to 1 · normal text"
+                "keywords": "Q: the MOST TRUE statement about how people | A: Memory fades over time · and often doesn't capture routine actions"
         },
         {
                 "id": 100,
@@ -1228,7 +1228,7 @@
                 ],
                 "answer": 3,
                 "explanation": "It's better to get a high response rate from a small sample than a low response rate from a big sample.",
-                "keywords": "Q: inclusive design principle | A: design for diverse abilities · benefits everyone"
+                "keywords": "Q: the MOST TRUE statement | A: It's better to get a high response"
         },
         {
                 "id": 101,
@@ -1241,7 +1241,7 @@
                 ],
                 "answer": 1,
                 "explanation": "The type of analysis you plan on doing",
-                "keywords": "Q: progressive disclosure | A: show necessary details · reveal complex info on demand"
+                "keywords": "Q: the MOST IMPORTANT consideration in picking what | A: The type of analysis you plan on"
         },
         {
                 "id": 102,
@@ -1254,7 +1254,7 @@
                 ],
                 "answer": 0,
                 "explanation": "They are the easiest type of question to analyze.",
-                "keywords": "Q: cognitive load reduction | A: chunk information · clear visual hierarchy"
+                "keywords": "Q: statement about open-ended questions is most FALSE | A: They are the easiest type of question"
         },
         {
                 "id": 103,
@@ -1267,7 +1267,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Diversity criteria",
-                "keywords": "Q: microcopy in UI | A: small instructional text · guide user actions"
+                "keywords": "Q: factors that capture the ways in which | A: Diversity criteria"
         },
         {
                 "id": 104,
@@ -1281,7 +1281,7 @@
                 ],
                 "answer": 4,
                 "explanation": "The names of the participants who encountered them",
-                "keywords": "Q: empty state design | A: guide users · next steps · onboarding"
+                "keywords": "Q: when reporting an issue found through user | A: The names of the participants who encountered"
         },
         {
                 "id": 105,
@@ -1294,7 +1294,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Notify participants as soon as they have met each task's success criteria",
-                "keywords": "Q: onboarding UX goal | A: teach core value · facilitate initial success"
+                "keywords": "Q: all of the following are important to | A: Notify participants as soon as they have"
         },
         {
                 "id": 106,
@@ -1307,7 +1307,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Declining to provide a recommendation, admitting you have no good ideas",
-                "keywords": "Q: breadcrumbs navigation | A: show current location · hierarchical trail"
+                "keywords": "Q: when making a recommendation for how to | A: Declining to provide a recommendation · admitting you have no good ideas"
         },
         {
                 "id": 107,
@@ -1320,7 +1320,7 @@
                 ],
                 "answer": 0,
                 "explanation": "The heuristics are exhaustive and detailed enough to tell a designer exactly what elements to include in every possible part of every possible user interface",
-                "keywords": "Q: call to action CTA | A: prompt immediate user action · clear button"
+                "keywords": "Q: neilsen's set of 10 heuristics was designed | A: The heuristics are exhaustive and detailed enough"
         },
         {
                 "id": 108,
@@ -1333,7 +1333,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Was it because you didn't know about the \"undo\" feature that you were unable to complete the task?",
-                "keywords": "Q: infinite scroll vs pagination | A: content discovery vs search and retrieval"
+                "keywords": "Q: a BAD question to ask during a | A: Was it because you didn't know about"
         },
         {
                 "id": 109,
@@ -1346,7 +1346,7 @@
                 ],
                 "answer": 3,
                 "explanation": "They provide bad data because responses are not standardized.",
-                "keywords": "Q: skeleton screens purpose | A: perceive faster load times · content placeholder"
+                "keywords": "Q: the LEAST true statement about open-ended questions | A: They provide bad data because responses are"
         },
         {
                 "id": 110,
@@ -1359,7 +1359,7 @@
                 ],
                 "answer": 2,
                 "explanation": "The more money you offer, the more likely people are to participate.",
-                "keywords": "Q: optimistic UI updates | A: update interface instantly · before server responds"
+                "keywords": "Q: lEAST true about extrinsic, or material, incentives | A: The more money you offer · the more likely people are to participate"
         },
         {
                 "id": 111,
@@ -1372,7 +1372,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Describing Opinions of a Group of People",
-                "keywords": "Q: mobile-first design approach | A: design smallest screen first · scale up"
+                "keywords": "Q: a STRENGTH of surveys as a UX | A: Describing Opinions of a Group of People"
         },
         {
                 "id": 112,
@@ -1385,7 +1385,7 @@
                 ],
                 "answer": 0,
                 "explanation": "It lists UX issues ranked by priority based on evidence of actual user testing feedback · It includes actionable recommendations of how to fix the UX issues",
-                "keywords": "Q: touch target size minimum | A: 44 by 44 pixels · touch accuracy",
+                "keywords": "Q: which of these aspects make the key (Select all that apply) | A: It lists UX issues ranked by priority",
                 "answers": [
                         0,
                         1
@@ -1402,7 +1402,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Complete the Test Script · Add task instructions for users to replicate",
-                "keywords": "Q: thumb zone in mobile UX | A: easy-to-reach area · single-handed use",
+                "keywords": "Q: if this was the full test plan, (Select all that apply) | A: Complete the Test Script",
                 "answers": [
                         1,
                         2
@@ -1419,7 +1419,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Severity · Evidence · Clear description of the problem",
-                "keywords": "Q: hamburger menu drawback | A: low discoverability · hides navigation items",
+                "keywords": "Q: for each UX issue, the report includes (Select all that apply) | A: Severity",
                 "answers": [
                         0,
                         1,
@@ -1439,7 +1439,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Value · Usability · Desirability · Adoptability",
-                "keywords": "Q: tab bar navigation role | A: top-level destinations · 3 to 5 items",
+                "keywords": "Q: components of UX were discussed in this (Select all that apply) | A: Value",
                 "answers": [
                         0,
                         1,
@@ -1458,7 +1458,7 @@
                 ],
                 "answer": 0,
                 "explanation": "They're open ended, not leading · They seek to learn about what problems there are with existing solutions · They are questions that can be answered by interviewing the target user population · They will help the researcher learn how users currently complete the activity that their design will try to improve",
-                "keywords": "Q: bottom sheet UI pattern | A: contextual options · accessible mobile surface",
+                "keywords": "Q: what makes these good research questions for (Select all that apply) | A: They're open ended, not leading",
                 "answers": [
                         0,
                         1,
@@ -1478,7 +1478,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Have stakeholders attend study sessions and participate in analyzing and interpreting data. · Create and show videos of critical moments during tests · Emails that include bullet point findings · Brief executive summary",
-                "keywords": "Q: modal dialog usage | A: critical decisions · interrupts workflow",
+                "keywords": "Q: what alternative approaches can you use to (Select all that apply) | A: Have stakeholders attend study sessions and participate",
                 "answers": [
                         1,
                         2,
@@ -1499,7 +1499,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Obtain Consent · Make introductions · Build rapport · Set expectations for duration and content of test · Set expectations for role of moderator and observer",
-                "keywords": "Q: toast notification behavior | A: non-intrusive feedback · auto dismisses",
+                "keywords": "Q: what elements should a script include for (Select all that apply) | A: Obtain Consent",
                 "answers": [
                         0,
                         1,
@@ -1519,7 +1519,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, II and III",
-                "keywords": "Q: inline form validation | A: instant feedback · upon field completion"
+                "keywords": "Q: what kinds of information might be part | A: I, II and III"
         },
         {
                 "id": 120,
@@ -1532,7 +1532,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, II, and III",
-                "keywords": "Q: accordion UI pattern | A: expand collapse sections · conserve space"
+                "keywords": "Q: steps will you be learning about in | A: I, II, and III"
         },
         {
                 "id": 121,
@@ -1545,7 +1545,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, II, and III",
-                "keywords": "Q: carousel slider drawback | A: low interaction rate · banner blindness"
+                "keywords": "Q: in which of the following contexts can | A: I, II, and III"
         },
         {
                 "id": 122,
@@ -1558,7 +1558,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, II and III",
-                "keywords": "Q: dropdown menu usability | A: hide options · slower selection than radio buttons"
+                "keywords": "Q: worth noticing in an observation? I. The | A: I, II and III"
         },
         {
                 "id": 123,
@@ -1571,7 +1571,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, II and III",
-                "keywords": "Q: radio button vs checkbox | A: single select vs multiple select"
+                "keywords": "Q: should you aim for when arranging interviews? | A: I, II and III"
         },
         {
                 "id": 124,
@@ -1584,7 +1584,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, II and III",
-                "keywords": "Q: toggle switch usage | A: binary state change · immediate effect"
+                "keywords": "Q: in a semi-structured interview, why would you | A: I, II and III"
         },
         {
                 "id": 125,
@@ -1598,7 +1598,7 @@
                 ],
                 "answer": 4,
                 "explanation": "V",
-                "keywords": "Q: tooltip UI component | A: brief explanatory text · on hover or focus"
+                "keywords": "Q: what consideration is not important when deciding | A: V"
         },
         {
                 "id": 126,
@@ -1611,7 +1611,7 @@
                 ],
                 "answer": 0,
                 "explanation": "I only",
-                "keywords": "Q: stepper UI component | A: multi-step progress · guided sequence"
+                "keywords": "Q: good guidelines for using an interview protocol? | A: I only"
         },
         {
                 "id": 127,
@@ -1624,7 +1624,7 @@
                 ],
                 "answer": 2,
                 "explanation": "I and III",
-                "keywords": "Q: sticky navigation bar | A: remains visible · during scrolling"
+                "keywords": "Q: techniques that might be used in qualitative | A: I and III"
         },
         {
                 "id": 128,
@@ -1637,7 +1637,7 @@
                 ],
                 "answer": 1,
                 "explanation": "I and III",
-                "keywords": "Q: mega menu usage | A: large multi-category sites · visual navigation"
+                "keywords": "Q: a method one would use to learn | A: I and III"
         },
         {
                 "id": 129,
@@ -1650,7 +1650,7 @@
                 ],
                 "answer": 2,
                 "explanation": "I and II",
-                "keywords": "Q: search autocomplete benefit | A: speeds up typing · suggests relevant queries"
+                "keywords": "Q: at what point in a product or | A: I and II"
         },
         {
                 "id": 130,
@@ -1664,7 +1664,7 @@
                 ],
                 "answer": 3,
                 "explanation": "II, III",
-                "keywords": "Q: faceted search filters | A: refine results · multiple dimensions"
+                "keywords": "Q: under what circumstances is remote testing appropriate? | A: II, III"
         },
         {
                 "id": 131,
@@ -1678,7 +1678,7 @@
                 ],
                 "answer": 3,
                 "explanation": "I, III, IV",
-                "keywords": "Q: zero search results page | A: suggest alternatives · spelling corrections"
+                "keywords": "Q: when is it most appropriate to conduct | A: I, III, IV"
         },
         {
                 "id": 132,
@@ -1692,7 +1692,7 @@
                 ],
                 "answer": 4,
                 "explanation": "I, III, IV, and V",
-                "keywords": "Q: gamification in UX | A: game mechanics · increase engagement"
+                "keywords": "Q: the hallmarks of good research questions? I. | A: I, III, IV, and V"
         },
         {
                 "id": 133,
@@ -1706,7 +1706,7 @@
                 ],
                 "answer": 1,
                 "explanation": "I, III, IV, V",
-                "keywords": "Q: voice user interface VUI | A: speech interaction · conversational commands"
+                "keywords": "Q: what preparations should you make ahead of | A: I, III, IV, V"
         },
         {
                 "id": 134,
@@ -1717,7 +1717,7 @@
                 ],
                 "answer": 0,
                 "explanation": "V, II, IV, VI, I, III",
-                "keywords": "Q: conversational AI UI | A: natural language prompts · contextual replies"
+                "keywords": "Q: write the stages of action in the | A: V, II, IV, VI, I, III"
         },
         {
                 "id": 135,
@@ -1730,7 +1730,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Reification",
-                "keywords": "Q: augmented reality AR UX | A: digital overlay · physical environment"
+                "keywords": "Q: ___ means \"to make an idea real | A: Reification"
         },
         {
                 "id": 136,
@@ -1743,7 +1743,7 @@
                 ],
                 "answer": 0,
                 "explanation": "The KJ Method",
-                "keywords": "Q: haptic feedback role | A: tactile confirmation · enhances realism"
+                "keywords": "Q: nother name for the affinity wall technique | A: The KJ Method"
         },
         {
                 "id": 137,
@@ -1756,7 +1756,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Individual, in-person, semi-structured.",
-                "keywords": "Q: dark mode benefit | A: reduces eye strain · battery efficiency"
+                "keywords": "Q: what kind of interviews are you learning | A: Individual, in-person, semi-structured"
         },
         {
                 "id": 138,
@@ -1769,7 +1769,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Perceived usability",
-                "keywords": "Q: micro-animations purpose | A: guide focus · smooth state transitions"
+                "keywords": "Q: system Usability Scale measure | A: Perceived usability"
         },
         {
                 "id": 139,
@@ -1782,7 +1782,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Instrument",
-                "keywords": "Q: skeuomorphism vs flat design | A: realistic textures vs clean minimalist shapes"
+                "keywords": "Q: what term is used to describe the | A: Instrument"
         },
         {
                 "id": 140,
@@ -1795,7 +1795,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Bipolar ordinal",
-                "keywords": "Q: neumorphism aesthetic | A: soft extruded shapes · subtle drop shadows"
+                "keywords": "Q: what type of question is the following (Extremely like – Extremely dislike, 1–5) | A: Bipolar ordinal"
         },
         {
                 "id": 141,
@@ -1808,7 +1808,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Understanding User Needs",
-                "keywords": "Q: course title | A: Understanding User Needs"
+                "keywords": "Q: title of this course | A: Understanding User Needs"
         },
         {
                 "id": 142,
@@ -1821,7 +1821,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Semi-structured interviews",
-                "keywords": "Q: course research techniques | A: Semi-structured interviews"
+                "keywords": "Q: research techniques were taught in this specific | A: Semi-structured interviews"
         },
         {
                 "id": 143,
@@ -1834,7 +1834,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Stylize",
-                "keywords": "Q: not iterative design phase | A: Stylize"
+                "keywords": "Q: not a phase in the iterative design | A: Stylize"
         },
         {
                 "id": 144,
@@ -1848,7 +1848,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Tradeoff analysis",
-                "keywords": "Q: not ideation method | A: Timed idea generation"
+                "keywords": "Q: not a method for doing ideation | A: Tradeoff analysis"
         },
         {
                 "id": 145,
@@ -1861,7 +1861,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Think-aloud protocol",
-                "keywords": "Q: observation methodology | A: Sit-and-stare methodology"
+                "keywords": "Q: observation methodologies did you learn in this | A: Think-aloud protocol"
         },
         {
                 "id": 146,
@@ -1874,7 +1874,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Critical incidents",
-                "keywords": "Q: data type interview notes | A: Qualitative data"
+                "keywords": "Q: data types is arguably the most important | A: Critical incidents"
         },
         {
                 "id": 147,
@@ -1886,7 +1886,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Social determinists",
-                "keywords": "Q: primary purpose of interview | A: develop understanding · user needs"
+                "keywords": "Q: which position on the social effects of | A: Social determinists"
         },
         {
                 "id": 148,
@@ -1899,7 +1899,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Criteria",
-                "keywords": "Q: Criteria in QOC framework | A: standards used · evaluate design options"
+                "keywords": "Q: which component of the QOC framework articulates | A: Criteria"
         },
         {
                 "id": 149,
@@ -1912,7 +1912,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Behavioral",
-                "keywords": "Q: think-aloud test administrator | A: remind participant · say thoughts aloud"
+                "keywords": "Q: which type of recruiting criteria would the | A: Behavioral"
         },
         {
                 "id": 150,
@@ -1925,7 +1925,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Nominal closed-ended",
-                "keywords": "Q: Bill Buxton design quote | A: Sketching"
+                "keywords": "Q: which type of question asks the respondent | A: Nominal closed-ended"
         },
         {
                 "id": 151,
@@ -1938,7 +1938,7 @@
                 ],
                 "answer": 1,
                 "explanation": "2-3",
-                "keywords": "Q: not open-ended question | A: How many cups of coffee · drink per day"
+                "keywords": "Q: about how many \"key findings\" should be | A: 2-3"
         },
         {
                 "id": 152,
@@ -1951,7 +1951,7 @@
                 ],
                 "answer": 1,
                 "explanation": "A schema",
-                "keywords": "Q: Bill Buxton compromise quote | A: True"
+                "keywords": "Q: a collection of associated concepts in long-term | A: A schema"
         },
         {
                 "id": 153,
@@ -1964,7 +1964,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Prototype",
-                "keywords": "Q: Bill Buxton all design good quote | A: False"
+                "keywords": "Q: \"A representation of a design, made before | A: Prototype"
         },
         {
                 "id": 154,
@@ -1977,7 +1977,7 @@
                 ],
                 "answer": 0,
                 "explanation": "A signifier",
-                "keywords": "Q: Lo-fi prototype requirement | A: False"
+                "keywords": "Q: a feature of an environment or system | A: A signifier"
         },
         {
                 "id": 155,
@@ -1990,7 +1990,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Feedback",
-                "keywords": "Q: drawing skills for sketches | A: False"
+                "keywords": "Q: a change in an environment or system | A: Feedback"
         },
         {
                 "id": 156,
@@ -2003,7 +2003,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Conceptual models",
-                "keywords": "Q: personas purely fictional | A: False"
+                "keywords": "Q: by helping users form effective conceptual models, | A: Conceptual models"
         },
         {
                 "id": 157,
@@ -2016,7 +2016,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Sketching",
-                "keywords": "Q: defaults rarely matter | A: False"
+                "keywords": "Q: bill Buxton claims that __________ is not | A: Sketching"
         },
         {
                 "id": 158,
@@ -2029,7 +2029,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Constraints",
-                "keywords": "Q: Wizard of Oz screen apps | A: False"
+                "keywords": "Q: reducing the set of available actions to | A: Constraints"
         },
         {
                 "id": 159,
@@ -2042,7 +2042,7 @@
                 ],
                 "answer": 0,
                 "explanation": "The spiral model",
-                "keywords": "Q: 10 heuristics exhaustive | A: False"
+                "keywords": "Q: a model of the design process that | A: The spiral model"
         },
         {
                 "id": 160,
@@ -2055,7 +2055,7 @@
                 ],
                 "answer": 1,
                 "explanation": "About 7",
-                "keywords": "Q: central vision angle | A: 5 degrees"
+                "keywords": "Q: how many \"items\" can a person retain | A: About 7"
         },
         {
                 "id": 161,
@@ -2068,7 +2068,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Support recognition over recall",
-                "keywords": "Q: instantaneous response time | A: 100 milliseconds"
+                "keywords": "Q: a \"direct manipulation interface\" is one that | A: Support recognition over recall"
         },
         {
                 "id": 162,
@@ -2081,7 +2081,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Qualitative",
-                "keywords": "Q: eye tracking pattern | A: The letter 'F'"
+                "keywords": "Q: critical incidents and verbal reports are both | A: Qualitative"
         },
         {
                 "id": 163,
@@ -2094,7 +2094,7 @@
                 ],
                 "answer": 1,
                 "explanation": "100 milliseconds",
-                "keywords": "Q: Pop-out effect | A: Pop-out"
+                "keywords": "Q: for a system's response to user input | A: 100 milliseconds"
         },
         {
                 "id": 164,
@@ -2107,7 +2107,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Nominal closed-ended, choice forced",
-                "keywords": "Q: KJ Method affinity wall | A: The KJ Method"
+                "keywords": "Q: multiple choice questions like this are really | A: Nominal closed-ended, choice forced"
         },
         {
                 "id": 165,
@@ -2120,7 +2120,7 @@
                 ],
                 "answer": 3,
                 "explanation": "The Gulf of Evaluation",
-                "keywords": "Q: Reification definition | A: Reification"
+                "keywords": "Q: if a user of a system is | A: The Gulf of Evaluation"
         },
         {
                 "id": 166,
@@ -2133,7 +2133,7 @@
                 ],
                 "answer": 2,
                 "explanation": "The Gulf of Execution",
-                "keywords": "Q: short-term memory items count | A: About 7"
+                "keywords": "Q: if a user of a system is | A: The Gulf of Execution"
         },
         {
                 "id": 167,
@@ -2146,7 +2146,7 @@
                 ],
                 "answer": 2,
                 "explanation": "UX Research methods",
-                "keywords": "Q: short-term memory duration | A: A few seconds"
+                "keywords": "Q: interviews, Observations, Surveys, User Testing, and Inspection | A: UX Research methods"
         },
         {
                 "id": 168,
@@ -2159,7 +2159,7 @@
                 ],
                 "answer": 0,
                 "explanation": "1, 2, 3",
-                "keywords": "Q: Bill Moggridge prototype quote | A: Prototype"
+                "keywords": "Q: rank these prototypes in order of fidelity, | A: 1, 2, 3"
         },
         {
                 "id": 169,
@@ -2172,7 +2172,7 @@
                 ],
                 "answer": 0,
                 "explanation": "5°",
-                "keywords": "Q: UX needs assessment scope device | A: on/off switch · better designed"
+                "keywords": "Q: the \"central vision\" portion of the human | A: 5°"
         },
         {
                 "id": 170,
@@ -2185,7 +2185,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Pop-out",
-                "keywords": "Q: UX needs assessment scope course | A: people who take course · want out of it"
+                "keywords": "Q: the effect that makes it easy to | A: Pop-out"
         },
         {
                 "id": 171,
@@ -2198,7 +2198,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Moderator",
-                "keywords": "Q: UX needs assessment scope store | A: local grocery store · accommodate customers"
+                "keywords": "Q: the person who greets participants and communicates | A: Moderator"
         },
         {
                 "id": 172,
@@ -2211,7 +2211,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Population",
-                "keywords": "Q: UX needs assessment scope website | A: Coursera interface · for quizzes"
+                "keywords": "Q: this term describes the total set of | A: Population"
         },
         {
                 "id": 173,
@@ -2224,7 +2224,7 @@
                 ],
                 "answer": 2,
                 "explanation": "The letter 'F'",
-                "keywords": "Q: survey error type missed population | A: Coverage error"
+                "keywords": "Q: the pattern of eye fixations that people | A: The letter 'F'"
         },
         {
                 "id": 174,
@@ -2237,7 +2237,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Measurement error",
-                "keywords": "Q: survey error type refusal | A: Nonresponse error"
+                "keywords": "Q: this is error that is introduced when | A: Measurement error"
         },
         {
                 "id": 175,
@@ -2250,7 +2250,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Nonresponse error",
-                "keywords": "Q: survey error type wrong questions | A: Measurement error"
+                "keywords": "Q: this is the error that is introduced | A: Nonresponse error"
         },
         {
                 "id": 176,
@@ -2263,7 +2263,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Sampling error",
-                "keywords": "Q: survey error type random sample | A: Sampling error"
+                "keywords": "Q: this is the error that is introduced | A: Sampling error"
         },
         {
                 "id": 177,
@@ -2276,7 +2276,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Formative",
-                "keywords": "Q: formative testing purpose | A: pre-release prototype · find UI problems"
+                "keywords": "Q: your client wants you to conduct a | A: Formative"
         },
         {
                 "id": 178,
@@ -2289,7 +2289,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Benchmark",
-                "keywords": "Q: summative testing purpose | A: evaluate usability · finished product"
+                "keywords": "Q: you are working on assessing the usability | A: Benchmark"
         },
         {
                 "id": 179,
@@ -2302,7 +2302,7 @@
                 ],
                 "answer": 0,
                 "explanation": "It has no single clear solution",
-                "keywords": "Q: benchmark testing purpose | A: demonstrate 99 percent · perform task under 1 min"
+                "keywords": "Q: what makes a problem \"wicked\" in design | A: It has no single clear solution"
         },
         {
                 "id": 180,
@@ -2314,7 +2314,7 @@
                 ],
                 "answer": 0,
                 "explanation": "It specifies where the user should click to progress to the next screen.",
-                "keywords": "Q: comparative testing purpose | A: compare two systems · or prototypes"
+                "keywords": "Q: what makes the example shown effective at | A: It specifies where the user should click"
         },
         {
                 "id": 181,
@@ -2328,7 +2328,7 @@
                 ],
                 "answer": 4,
                 "explanation": "All of the others",
-                "keywords": "Q: semi-structured interview tone | A: conversational tone"
+                "keywords": "Q: what makes these good research questions for | A: All of the others"
         },
         {
                 "id": 182,
@@ -2341,7 +2341,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Yes, any type of prototype can be used for user testing",
-                "keywords": "Q: leading question in interview | A: Was it because you did not know · about X"
+                "keywords": "Q: could you run user tests with this | A: Yes · any type of prototype can be used for user testing"
         },
         {
                 "id": 183,
@@ -2354,7 +2354,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Yes, it has users test the core functions of the app",
-                "keywords": "Q: user test scope quality | A: Yes · test core functions · of app"
+                "keywords": "Q: is this a good scope for a | A: Yes · it has users test the core functions of the app"
         },
         {
                 "id": 184,
@@ -2367,7 +2367,7 @@
                 ],
                 "answer": 1,
                 "explanation": "User control and freedom",
-                "keywords": "Q: test participant completed task | A: participant declares done · avoid moderator bias"
+                "keywords": "Q: what heuristic does this violate | A: User control and freedom"
         },
         {
                 "id": 185,
@@ -2380,7 +2380,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Check map, Help, Activate function \"Robbery\"",
-                "keywords": "Q: critical incidents in test | A: severe usability problems · encountered by users"
+                "keywords": "Q: among key tasks that were identified | A: Check map, Help, Activate function \"Robbery\""
         },
         {
                 "id": 186,
@@ -2393,7 +2393,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Wireframes",
-                "keywords": "Q: test report findings count | A: 2 to 3 · 5 to 10 findings"
+                "keywords": "Q: this example would most likely be an | A: Wireframes"
         },
         {
                 "id": 187,
@@ -2406,7 +2406,7 @@
                 ],
                 "answer": 2,
                 "explanation": "It \"leads the witness\"",
-                "keywords": "Q: Stage 1 visual primitives | A: color · contrast · orientation · motion"
+                "keywords": "Q: problem with the following task description? \"Go | A: It \"leads the witness\""
         },
         {
                 "id": 188,
@@ -2419,7 +2419,7 @@
                 ],
                 "answer": 1,
                 "explanation": "It is not verifiable",
-                "keywords": "Q: not Stage 1 visual primitive | A: Proximity"
+                "keywords": "Q: problem with the following task description? \"Go | A: It is not verifiable"
         },
         {
                 "id": 189,
@@ -2432,7 +2432,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Leads to acquiescence bias",
-                "keywords": "Q: long-term memory retrieval factors | A: frequency · recency · strength of association"
+                "keywords": "Q: main problem with the \"Agree/Disagree\" response scale | A: Leads to acquiescence bias"
         },
         {
                 "id": 190,
@@ -2445,7 +2445,7 @@
                 ],
                 "answer": 0,
                 "explanation": "The formal analysis of data that is not all quantified or quantifiable.",
-                "keywords": "Q: not retrieval factor long-term memory | A: Accuracy"
+                "keywords": "Q: qualitative data analysis | A: The formal analysis of data that is"
         },
         {
                 "id": 191,
@@ -2458,7 +2458,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Whether users can successfully perform the tasks that you designed the system to support.",
-                "keywords": "Q: nominal closed-ended question | A: categories · no natural order"
+                "keywords": "Q: user testing particularly well suited to tell | A: Whether users can successfully perform the tasks"
         },
         {
                 "id": 192,
@@ -2471,7 +2471,7 @@
                 ],
                 "answer": 2,
                 "explanation": "It helps you understand why test participants had difficulties when using the system",
-                "keywords": "Q: ordinal closed-ended question | A: ordered categories · rating scale"
+                "keywords": "Q: key benefit of collecting qualitative data during | A: It helps you understand why test participants"
         },
         {
                 "id": 193,
@@ -2484,7 +2484,7 @@
                 ],
                 "answer": 1,
                 "explanation": "The question stem doesn't include both poles of the scale.",
-                "keywords": "Q: bipolar scale survey | A: two opposite extremes · positive and negative"
+                "keywords": "Q: main problem with the following survey question? | A: The question stem doesn't include both poles"
         },
         {
                 "id": 194,
@@ -2497,7 +2497,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Choose specific screens or interactions to focus on",
-                "keywords": "Q: unforced choice survey question | A: neutral or don't know · option provided"
+                "keywords": "Q: first step in conducting a Heuristic Evaluation | A: Choose specific screens or interactions to focus"
         },
         {
                 "id": 195,
@@ -2510,7 +2510,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Wherever possible, have user tests conducted by neutral third parties who have no investment in the outcome of the test",
-                "keywords": "Q: forced choice survey question | A: no neutral option · must choose side"
+                "keywords": "Q: what can UX researchers do to minimize | A: Wherever possible · have user tests conducted by neutral third parties who have no investment in the outcome of the test"
         },
         {
                 "id": 196,
@@ -2523,7 +2523,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Participants are likely to tell us what they think we want to hear",
-                "keywords": "Q: Acquiescence bias survey | A: agree with statements · regardless of content"
+                "keywords": "Q: concept of \"demand characteristics\" warn us about | A: Participants are likely to tell us what"
         },
         {
                 "id": 197,
@@ -2536,7 +2536,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Your overarching question(s).",
-                "keywords": "Q: Social desirability bias | A: answer favorably · gain social approval"
+                "keywords": "Q: what should you keep in mind throughout | A: Your overarching question(s)"
         },
         {
                 "id": 198,
@@ -2549,7 +2549,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Make clusters out of related information.",
-                "keywords": "Q: probability sampling definition | A: every member · known chance of selection"
+                "keywords": "Q: what should you do when clustering data | A: Make clusters out of related information"
         },
         {
                 "id": 199,
@@ -2562,7 +2562,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Maintain a conversational tone and use the interview protocol as a loose guideline.",
-                "keywords": "Q: convenience sampling definition | A: easily accessible participants · friends social media"
+                "keywords": "Q: what should be your approach in conducting | A: Maintain a conversational tone and use the"
         },
         {
                 "id": 200,
@@ -2575,7 +2575,7 @@
                 ],
                 "answer": 0,
                 "explanation": "A self-contained summary of the knowledge in the associated cluster.",
-                "keywords": "Q: snowball sampling definition | A: participants recruit · other participants"
+                "keywords": "Q: what should a new note you write | A: A self-contained summary of the knowledge in"
         },
         {
                 "id": 201,
@@ -2588,7 +2588,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Prompt the user to convey their thinking out loud with short questions.",
-                "keywords": "Q: purposive sampling definition | A: selected based on · specific characteristics"
+                "keywords": "Q: what should you do during the think-aloud | A: Prompt the user to convey their thinking"
         },
         {
                 "id": 202,
@@ -2601,7 +2601,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Where do users currently look for products or services like the one we will offer?",
-                "keywords": "Q: survey measurement accuracy | A: broad group descriptions · not precise metrics"
+                "keywords": "Q: questions would be most relevant to the | A: Where do users currently look for products"
         },
         {
                 "id": 203,
@@ -2614,7 +2614,7 @@
                 ],
                 "answer": 3,
                 "explanation": "You plan to invite multiple stakeholders to observe the test sessions",
-                "keywords": "Q: post-test questionnaire use | A: quantified subjective reactions · after system use"
+                "keywords": "Q: would be a good reason for using | A: You plan to invite multiple stakeholders to"
         },
         {
                 "id": 204,
@@ -2627,7 +2627,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Results can be biased because people semi-consciously will try to look acceptable to the interviewer.",
-                "keywords": "Q: social desirability interview mode | A: try to look acceptable · to interviewer"
+                "keywords": "Q: the social desirability outcomes in interview-led survey | A: Results can be biased because people semi-consciously"
         },
         {
                 "id": 205,
@@ -2640,7 +2640,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Current values of all system inputs and variables, and rules for operating on those values",
-                "keywords": "Q: system state representation | A: current values of inputs · variables · operating rules"
+                "keywords": "Q: represents the system's state | A: Current values of all system inputs and variables · and rules for operating on those values"
         },
         {
                 "id": 206,
@@ -2653,7 +2653,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Can you tell me about the most recent time when you used a GPS device?",
-                "keywords": "Q: good open-ended interview question | A: tell me most recent time · used GPS device"
+                "keywords": "Q: good open-ended question in semi-structured interview | A: Can you tell me about the most"
         },
         {
                 "id": 207,
@@ -2666,7 +2666,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Asking people who use a site's shopping cart how they feel about that experience.",
-                "keywords": "Q: purposive sampling example | A: asking shopping cart users · about experience"
+                "keywords": "Q: an example of purposive sampling | A: Asking people who use a site's shopping"
         },
         {
                 "id": 208,
@@ -2679,7 +2679,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Error can be reduced by designing surveys as well as possible within resource constraints.",
-                "keywords": "Q: survey error reduction | A: reduce error · within resource constraints"
+                "keywords": "Q: the most accurate statement | A: Error can be reduced by designing surveys"
         },
         {
                 "id": 209,
@@ -2692,7 +2692,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Surveys are good at broad descriptions of groups, but not at precise measurements.",
-                "keywords": "Q: survey measurement capability | A: broad descriptions of groups · not precise measurements"
+                "keywords": "Q: most accurate | A: Surveys are good at broad descriptions of groups · but not at precise measurements"
         },
         {
                 "id": 210,
@@ -2705,7 +2705,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Obtaining quantified measures of participants subjective reactions to using a system",
-                "keywords": "Q: post-test questionnaire good use | A: quantified measures · subjective reactions"
+                "keywords": "Q: an example of a good use of | A: Obtaining quantified measures of participants subjective reactions"
         },
         {
                 "id": 211,
@@ -2718,7 +2718,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Every member of your population has some chance to be selected for the survey.",
-                "keywords": "Q: probability sample definition | A: every member of population · some chance to be selected"
+                "keywords": "Q: the best definition of a probability sample | A: Every member of your population has some"
         },
         {
                 "id": 212,
@@ -2731,7 +2731,7 @@
                 ],
                 "answer": 2,
                 "explanation": "They are partners with the researchers administering the test, working with together to find flaws in the system design",
-                "keywords": "Q: user test participant role | A: partners with researchers · find flaws in design"
+                "keywords": "Q: the role of a participant in a | A: They are partners with the researchers administering the test · working with together to find flaws in the system design"
         },
         {
                 "id": 213,
@@ -2744,7 +2744,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Practice, practice, practice!",
-                "keywords": "Q: Carnegie Hall directions | A: Practice, practice, practice!"
+                "keywords": "Q: you get to Carnegie Hall | A: Practice, practice, practice!"
         },
         {
                 "id": 214,
@@ -2758,7 +2758,7 @@
                 ],
                 "answer": 2,
                 "explanation": "The number of personas should match the number of classes of target users that the designers have identified in the formative work",
-                "keywords": "Q: personas count for project | A: match number of classes · target users identified"
+                "keywords": "Q: many personas should designers create for a | A: The number of personas should match the"
         },
         {
                 "id": 215,
@@ -2771,7 +2771,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Focus on collecting data that could help explain differences in task outcomes.",
-                "keywords": "Q: participant questionnaire data | A: explain differences · in task outcomes"
+                "keywords": "Q: when using questionnaires to collect characteristic, behavioral, | A: Focus on collecting data that could help"
         },
         {
                 "id": 216,
@@ -2784,7 +2784,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Order them from easiest to hardest, so that your participants feel more comfortable.",
-                "keywords": "Q: test task order design | A: easiest to hardest · participants feel comfortable"
+                "keywords": "Q: when designing the set of tasks you | A: Order them from easiest to hardest · so that your participants feel more comfortable"
         },
         {
                 "id": 217,
@@ -2798,7 +2798,7 @@
                 ],
                 "answer": 4,
                 "explanation": "All of the others",
-                "keywords": "Q: brainstorming facilitator importance | A: All of the others"
+                "keywords": "Q: it important to have a facilitator for | A: All of the others"
         },
         {
                 "id": 218,
@@ -2811,7 +2811,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Allowing the moderator to declare a task \"done\" could give the participant more information than they would have if conducting the task outside the test environment",
-                "keywords": "Q: participant announces done task | A: moderator declaring done · gives participant extra information"
+                "keywords": "Q: it important to ask participants to announce | A: Allowing the moderator to declare a task"
         },
         {
                 "id": 219,
@@ -2824,7 +2824,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Because quick idea generation helps designers generate a lot of ideas",
-                "keywords": "Q: ideation speed emphasis | A: quick idea generation · generate lot of ideas"
+                "keywords": "Q: ideation emphasize the speed of idea generation | A: Because quick idea generation helps designers generate"
         },
         {
                 "id": 220,
@@ -2837,7 +2837,7 @@
                 ],
                 "answer": 3,
                 "explanation": "All of the others",
-                "keywords": "Q: storyboards vs scenarios | A: All of the others"
+                "keywords": "Q: a designer create storyboards as opposed to | A: All of the others"
         },
         {
                 "id": 221,
@@ -2850,7 +2850,7 @@
                 ],
                 "answer": 0,
                 "explanation": "The use of keyboard \"accelerator\" shortcuts",
-                "keywords": "Q: flexibility efficiency technique | A: keyboard accelerator shortcuts"
+                "keywords": "Q: a recommended technique for supporting \"flexibility and | A: The use of keyboard \"accelerator\" shortcuts"
         },
         {
                 "id": 222,
@@ -2863,7 +2863,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Answers that are surprising or unexpected.",
-                "keywords": "Q: interview responses attention | A: answers surprising · unexpected"
+                "keywords": "Q: among responses by interview participants that are | A: Answers that are surprising or unexpected"
         },
         {
                 "id": 223,
@@ -2876,7 +2876,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Supporting standards allows users to leverage \"schemas\" they have developed through prior experiences with similar systems",
-                "keywords": "Q: Nielsen platform standards importance | A: leverage schemas · prior experiences with similar systems"
+                "keywords": "Q: \"platform standards\" are important to support in | A: Supporting standards allows users to leverage \"schemas\""
         },
         {
                 "id": 224,
@@ -2889,7 +2889,7 @@
                 ],
                 "answer": 3,
                 "explanation": "support \"undo\" and \"redo\" to help users recover from mistakes",
-                "keywords": "Q: trial and error learning support | A: support undo · redo · recover from mistakes"
+                "keywords": "Q: because some users learn how to use | A: support \"undo\" and \"redo\" to help users"
         },
         {
                 "id": 225,
@@ -2902,7 +2902,7 @@
                 ],
                 "answer": 1,
                 "explanation": "reducing clutter and organizing information makes it easier for people to find what they are looking for",
-                "keywords": "Q: aesthetic minimalist design reason | A: reducing clutter · easier to find info"
+                "keywords": "Q: it's important to use an \"aesthetic and | A: reducing clutter and organizing information makes it"
         },
         {
                 "id": 226,
@@ -2915,7 +2915,7 @@
                 ],
                 "answer": 3,
                 "explanation": "How could the customer queue at the local post office be designed better to accommodate customers?",
-                "keywords": "Q: needs assessment post office queue | A: customer queue · local post office"
+                "keywords": "Q: which of the following is the best-scoped | A: How could the customer queue at the"
         },
         {
                 "id": 227,
@@ -2928,7 +2928,7 @@
                 ],
                 "answer": 3,
                 "explanation": "How do users feel about Coursera's interface for quizzes?",
-                "keywords": "Q: needs assessment Coursera quiz | A: Coursera interface · for quizzes"
+                "keywords": "Q: which of the following is the best-scoped | A: How do users feel about Coursera's interface"
         },
         {
                 "id": 228,
@@ -2941,7 +2941,7 @@
                 ],
                 "answer": 1,
                 "explanation": "What do people who take this course want out of it?",
-                "keywords": "Q: needs assessment course takers | A: what people want · out of this course"
+                "keywords": "Q: which of the following is the best-scoped | A: What do people who take this course"
         },
         {
                 "id": 229,
@@ -2954,7 +2954,7 @@
                 ],
                 "answer": 1,
                 "explanation": "The ability of the user to tell if the system did what the user was trying to do.",
-                "keywords": "Q: Gulf of Evaluation definition | A: tell if system did · what user was trying to do"
+                "keywords": "Q: gulf of evaluation refers to which of | A: The ability of the user to tell"
         },
         {
                 "id": 230,
@@ -2967,7 +2967,7 @@
                 ],
                 "answer": 2,
                 "explanation": "The discrepancy between what the user is trying to do and what he/she is able to do using the system's interface.",
-                "keywords": "Q: Gulf of Execution definition | A: discrepancy between goal · interface actions"
+                "keywords": "Q: gulf of execution refers to which of | A: The discrepancy between what the user is"
         },
         {
                 "id": 231,
@@ -2980,7 +2980,7 @@
                 ],
                 "answer": 1,
                 "explanation": "they allow a design to take advantage of users' existing schema.",
-                "keywords": "Q: consistency standards metaphors | A: take advantage · users existing schema"
+                "keywords": "Q: the use of consistency, standards, and metaphor | A: they allow a design to take advantage"
         },
         {
                 "id": 232,
@@ -2993,7 +2993,7 @@
                 ],
                 "answer": 2,
                 "explanation": "The standards used to evaluate different design options",
-                "keywords": "Q: QOC framework Criteria | A: standards used · evaluate design options"
+                "keywords": "Q: in the \"Questions, Options, Criteria\" framework, what | A: The standards used to evaluate different design"
         },
         {
                 "id": 233,
@@ -3006,7 +3006,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Because \"burning toast\" and \"burning fingers\" were associated with two different concepts that went better with other affinity notes.",
-                "keywords": "Q: affinity wall burning notes | A: burning toast and burning fingers · different concepts"
+                "keywords": "Q: in the affinity wall demo video about | A: Because \"burning toast\" and \"burning fingers\" were"
         },
         {
                 "id": 234,
@@ -3019,7 +3019,7 @@
                 ],
                 "answer": 3,
                 "explanation": "Is the color scheme visually appealing?",
-                "keywords": "Q: wireframe cannot answer | A: color scheme · visually appealing"
+                "keywords": "Q: one of the questions a wireframe cannot | A: Is the color scheme visually appealing?"
         },
         {
                 "id": 235,
@@ -3032,7 +3032,7 @@
                 ],
                 "answer": 0,
                 "explanation": "By envisioning how a technology might address the needs identified in formative work",
-                "keywords": "Q: scenarios move toward solution | A: envisioning technology · address needs in formative work"
+                "keywords": "Q: personas represent target users and are, thus, | A: By envisioning how a technology might address"
         },
         {
                 "id": 236,
@@ -3045,7 +3045,7 @@
                 ],
                 "answer": 3,
                 "explanation": "They should focus on information that contributes to the distinct needs and potential barriers to and motivations for use that each class of target users has in relation to the technology being developed",
-                "keywords": "Q: persona information decision | A: distinct needs · barriers · motivations for use"
+                "keywords": "Q: personas include different types of information, from | A: They should focus on information that contributes"
         },
         {
                 "id": 237,
@@ -3058,7 +3058,7 @@
                 ],
                 "answer": 2,
                 "explanation": "It helps prevent errors before they happen",
-                "keywords": "Q: in-process form feedback benefit | A: prevent errors · before they happen"
+                "keywords": "Q: some web forms give instantaneous feedback about | A: It helps prevent errors before they happen"
         },
         {
                 "id": 238,
@@ -3073,7 +3073,7 @@
                 ],
                 "answer": 4,
                 "explanation": "All of the others",
-                "keywords": "Q: iterative design loops | A: All of the others"
+                "keywords": "Q: the design process is highly iterative. Which | A: All of the others"
         },
         {
                 "id": 239,
@@ -3086,7 +3086,7 @@
                 ],
                 "answer": 2,
                 "explanation": "due to the limits of short-term memory, users will have forgotten the first items by the time they've gotten to the end of a long list.",
-                "keywords": "Q: keep lists short reason | A: short-term memory limits · forgotten first items"
+                "keywords": "Q: the recommendation \"keep lists of options short\" | A: due to the limits of short-term memory · users will have forgotten the first items by the time they've gotten to the end of a long list"
         },
         {
                 "id": 240,
@@ -3099,7 +3099,7 @@
                 ],
                 "answer": 2,
                 "explanation": "Because it focuses on the needs, preferences, and perspectives of a human user (or potential user).",
-                "keywords": "Q: human-centered methodology reason | A: focuses on needs · preferences · perspectives of user"
+                "keywords": "Q: the methodology you learned in this course | A: Because it focuses on the needs · preferences · and perspectives of a human user (or potential user)"
         },
         {
                 "id": 241,
@@ -3112,7 +3112,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Framing, exploring, refining, finalizing",
-                "keywords": "Q: design process key stages | A: Framing · exploring · refining · finalizing"
+                "keywords": "Q: the key stages of the design process | A: Framing, exploring, refining, finalizing"
         },
         {
                 "id": 242,
@@ -3125,7 +3125,7 @@
                 ],
                 "answer": 3,
                 "explanation": "All of the others",
-                "keywords": "Q: design effective output requirements | A: All of the others"
+                "keywords": "Q: designer need to know in order to | A: All of the others"
         },
         {
                 "id": 243,
@@ -3138,7 +3138,7 @@
                 ],
                 "answer": 1,
                 "explanation": "Feature detection, pattern recognition, object recognition",
-                "keywords": "Q: visual perception stages | A: Feature detection · pattern recognition · object recognition"
+                "keywords": "Q: stages of visual perception | A: Feature detection, pattern recognition, object recognition"
         },
         {
                 "id": 244,
@@ -3151,7 +3151,7 @@
                 ],
                 "answer": 1,
                 "explanation": "To prioritize usability issues based on their severity",
-                "keywords": "Q: heuristic evaluation severity scale | A: prioritize usability issues · based on severity"
+                "keywords": "Q: 4-point severity scale used for in Heuristic | A: To prioritize usability issues based on their"
         },
         {
                 "id": 245,
@@ -3164,7 +3164,7 @@
                 ],
                 "answer": 1,
                 "explanation": "It violates help and documentation heuristic, as it should be concise and task-oriented",
-                "keywords": "Q: lengthy help documentation assessment | A: violates help and documentation · should be concise and task-oriented"
+                "keywords": "Q: a website's help documentation is lengthy and | A: It violates help and documentation heuristic · as it should be concise and task-oriented"
         },
         {
                 "id": 246,
@@ -3177,7 +3177,7 @@
                 ],
                 "answer": 0,
                 "explanation": "Testing ideas, assessing user needs, and reflecting on the design",
-                "keywords": "Q: prototype purpose | A: testing ideas · assessing user needs · reflecting on design"
+                "keywords": "Q: prototype help designers achieve | A: Testing ideas · assessing user needs · and reflecting on the design"
         },
         {
                 "id": 247,
@@ -3190,7 +3190,7 @@
                 ],
                 "answer": 1,
                 "explanation": "By allowing researchers to gather feedback from participants across multiple locations",
-                "keywords": "Q: remote testing participant diversity | A: gather feedback · participants across multiple locations"
+                "keywords": "Q: es remote testing improve participant diversity | A: By allowing researchers to gather feedback from"
         }
 ];
     global.QUIZ_BANKS = global.QUIZ_BANKS || {};
