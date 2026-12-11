@@ -10,8 +10,8 @@ import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
-const BANK_IDS = ["swr", "fer", "swt", "ktct", "wdu"];
-const BANK_LABELS = { swr: "SWR", fer: "FER", swt: "SWT", ktct: "Kinh tế chính trị", wdu: "WDU" };
+const BANK_IDS = ["swr", "fer", "swt", "ktct", "wdu", "enw"];
+const BANK_LABELS = { swr: "SWR", fer: "FER", swt: "SWT", ktct: "Kinh tế chính trị", wdu: "WDU", enw: "ENW493c" };
 
 const OPTION_RE = /^([A-Fa-f])[\.\)]\s*(.*)$/;
 const ANSWER_RE = /^[A-Fa-f]{1,5}$/;
@@ -111,6 +111,14 @@ function parseMd(text) {
             i++;
         }
 
+        const explLines = [];
+        while (i < lines.length && lines[i].trim().startsWith(">")) {
+            const eText = lines[i].trim().replace(/^>\s*/, "").trim();
+            if (eText) explLines.push(eText);
+            i++;
+        }
+        const customExplanation = explLines.join(" ").replace(/\s+/g, " ").trim();
+
         qNum++;
         const textQ = qLines.join(" ").replace(/\s+/g, " ").trim();
         const letters = answerKey ? answerKey.split("") : [];
@@ -136,7 +144,7 @@ function parseMd(text) {
             text: textQ,
             options: finalOptions,
             answer: answerIndices[0],
-            explanation: correct,
+            explanation: customExplanation || correct,
             keywords: makeKeywords(
                 textQ,
                 selected.map((o) => o.text)

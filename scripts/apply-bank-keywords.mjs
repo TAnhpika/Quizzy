@@ -18,6 +18,7 @@ const KEYWORDS_PATH = path.join(__dirname, `${bankId}-keywords.json`);
 
 const BANK_HEADERS = {
     swr: (n) => `/** Ngân hàng câu hỏi: SWR (${n} câu) — load on demand */`,
+    enw: (n) => `/** Ngân hàng câu hỏi: ENW493c (${n} câu) — load on demand */`,
 };
 
 function loadBank() {

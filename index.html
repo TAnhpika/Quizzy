@@ -104,8 +104,8 @@
             }
             #screen-game #options-container {
                 min-height: 0;
-                overflow: hidden;
-                align-content: center;
+                overflow-y: auto;
+                align-content: safe center;
             }
             #screen-game .option-btn {
                 min-height: 0;
@@ -1910,6 +1910,18 @@
                     bankIds: ["swr"],
                     hidden: true,
                 },
+                enw: {
+                    id: "enw",
+                    name: "ENW493c",
+                    subtitle: "Research Methods & Academic Writing",
+                    icon: "fa-feather-pointed",
+                    iconColor: "text-indigo-500",
+                    cardBorder: "border-indigo-200",
+                    cardHover: "hover:border-indigo-300",
+                    cardIconBg: "bg-indigo-50",
+                    cardIconColor: "text-indigo-500",
+                    bankIds: ["enw"],
+                },
                 fer: {
                     id: "fer",
                     name: "FER",
@@ -1999,6 +2011,21 @@
                     cardIconBg: "bg-rose-50",
                     cardIconColor: "text-rose-500",
                     questionCount: 247,
+                    keywordsEnabled: true,
+                },
+                enw: {
+                    id: "enw",
+                    name: "ENW493c",
+                    titleLines: ["ĐƯỜNG LÊN ĐỈNH", "ENW493C"],
+                    icon: "fa-feather-pointed",
+                    iconColor: "text-indigo-500",
+                    borderColor: "border-indigo-50",
+                    gradient: "from-indigo-600 via-blue-500 to-sky-500",
+                    cardBorder: "border-indigo-200",
+                    cardHover: "hover:border-indigo-300",
+                    cardIconBg: "bg-indigo-50",
+                    cardIconColor: "text-indigo-500",
+                    questionCount: 101,
                     keywordsEnabled: true,
                 },
             };
@@ -4355,12 +4382,19 @@
                     const isMarked = markedQuestions.includes(q.id);
                     const isReviewed = reviewedQuestions.includes(q.id);
                     const correctSet = new Set(getCorrectAnswers(q));
+                    const correctText = getCorrectAnswers(q)
+                        .map((i) => q.options[i] || "")
+                        .join(" · ")
+                        .replace(/\.$/, "")
+                        .trim();
+                    const explText = (q.explanation || "").trim();
+                    const hasCustomExpl = explText && !isAnswerRepeat(explText, correctText);
                     const statusBadge = isReviewed
                         ? `<span class='text-xs font-black bg-green-100 text-green-700 px-2 py-1 rounded-lg'>✅ Đã Ôn</span>`
                         : isMarked
                           ? `<span class='text-xs font-black bg-orange-100 text-orange-700 px-2 py-1 rounded-lg'>📌 Chưa thuộc</span>`
                           : "";
-                    list.innerHTML += `<div class='bg-white rounded-2xl p-4 sm:p-6 shadow-sm border-2 ${isReviewed ? "border-green-100" : "border-slate-100"}'><div class='flex items-center justify-between gap-2 mb-2 sm:mb-3 min-h-[1.75rem]'>${statusBadge || "<span></span>"}<button onclick='toggleMarkHandbook(${q.id}, this)' class='shrink-0 text-xl sm:text-2xl ${isMarked ? "text-orange-500" : "text-slate-200"}'><i class='fa-solid fa-bookmark'></i></button></div><h4 class='font-black mb-3 sm:mb-4 text-sm sm:text-base'>Câu ${q.id}: ${escapeHtml(q.text)}</h4><div class='text-slate-600 border-l-4 border-pink-200 pl-3 sm:pl-4 text-sm sm:text-base'>${q.options.map((o, i) => `<div class='${correctSet.has(i) ? "text-green-700 font-bold" : ""}'>${String.fromCharCode(65 + i)}. ${escapeHtml(o)}</div>`).join("")}</div>${isKeywordsEnabled() && getQuestionKeywords(q) ? `<div class='bg-yellow-50 p-3 sm:p-4 rounded-xl text-yellow-800 text-xs sm:text-sm italic mt-3 sm:mt-4'>Keywords: ${escapeHtml(getQuestionKeywords(q))}</div>` : ""}</div>`;
+                    list.innerHTML += `<div class='bg-white rounded-2xl p-4 sm:p-6 shadow-sm border-2 ${isReviewed ? "border-green-100" : "border-slate-100"}'><div class='flex items-center justify-between gap-2 mb-2 sm:mb-3 min-h-[1.75rem]'>${statusBadge || "<span></span>"}<button onclick='toggleMarkHandbook(${q.id}, this)' class='shrink-0 text-xl sm:text-2xl ${isMarked ? "text-orange-500" : "text-slate-200"}'><i class='fa-solid fa-bookmark'></i></button></div><h4 class='font-black mb-3 sm:mb-4 text-sm sm:text-base'>Câu ${q.id}: ${escapeHtml(q.text)}</h4><div class='text-slate-600 border-l-4 border-pink-200 pl-3 sm:pl-4 text-sm sm:text-base'>${q.options.map((o, i) => `<div class='${correctSet.has(i) ? "text-green-700 font-bold" : ""}'>${String.fromCharCode(65 + i)}. ${escapeHtml(o)}</div>`).join("")}</div>${isKeywordsEnabled() && getQuestionKeywords(q) ? `<div class='bg-yellow-50 p-3 sm:p-4 rounded-xl text-yellow-800 text-xs sm:text-sm italic mt-3 sm:mt-4'>Keywords: ${escapeHtml(getQuestionKeywords(q))}</div>` : ""}${hasCustomExpl ? `<div class='bg-indigo-50 p-3 sm:p-4 rounded-xl text-indigo-900 text-xs sm:text-sm mt-2'><span class='font-bold'>Giải thích:</span> ${escapeHtml(explText)}</div>` : ""}</div>`;
                 });
             }
             function toggleMarkHandbook(id, btn) {
