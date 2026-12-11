@@ -77,8 +77,7 @@ Hệ thống không có đăng nhập tài khoản truyền thống. Một ngư�
 | `swr`    | SWR | `swr` (300 câu) |
 | `fer`    | FER | `fer` (287 câu) |
 | `swt`    | SWT | `swt` (332 câu) |
-| `ktct`   | Kinh tế chính trị | `ktct` (300 câu) |
-| `wdu`    | WDU | `wdu` (247 câu) |
+| `enw`    | ENW493c | `enw` (101 câu) |
 
 ---
 

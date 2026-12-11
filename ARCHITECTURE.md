@@ -32,8 +32,6 @@ Quizzy/
 │   ├── swr.js
 │   ├── fer.js
 │   ├── swt.js
-│   ├── ktct.js
-│   ├── wdu.js
 │   └── enw.js
 ├── banks/memozy/           # Ngân hàng từ vựng IELTS
 │   ├── catalog.js          # Cây Skill → Group → Leaf
@@ -132,8 +130,6 @@ SRS grades: Again 1d / Hard 3d / Good 7d / Easy 14d (cùng thuật toán Anki-li
 | `swr.js`       | SWR        | 300    |
 | `fer.js`       | FER        | 287    |
 | `swt.js`       | SWT        | 332    |
-| `ktct.js`      | Kinh tế chính trị | 300 |
-| `wdu.js`       | WDU        | 247    |
 | `enw.js`       | ENW493c    | 101    |
 
 Thêm môn mới: khai báo trong `SUBJECTS` + tạo `banks/{id}.js` + `questionCount` trong SUBJECTS.
