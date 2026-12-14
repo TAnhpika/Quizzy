@@ -10,8 +10,8 @@ import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
-const BANK_IDS = ["swr", "fer", "swt", "enw"];
-const BANK_LABELS = { swr: "SWR", fer: "FER", swt: "SWT", enw: "ENW493c" };
+const BANK_IDS = ["swr", "fer", "swt"];
+const BANK_LABELS = { swr: "SWR", fer: "FER", swt: "SWT" };
 
 const OPTION_RE = /^([A-Fa-f])[\.\)]\s*(.*)$/;
 const ANSWER_RE = /^[A-Fa-f]{1,5}$/;

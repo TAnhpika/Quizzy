@@ -31,8 +31,7 @@ Quizzy/
 ├── banks/                  # Ngân hàng Quizzy — load on demand
 │   ├── swr.js
 │   ├── fer.js
-│   ├── swt.js
-│   └── enw.js
+│   └── swt.js
 ├── banks/memozy/           # Ngân hàng từ vựng IELTS
 │   ├── catalog.js          # Cây Skill → Group → Leaf
 │   ├── reading.js
@@ -130,7 +129,6 @@ SRS grades: Again 1d / Hard 3d / Good 7d / Easy 14d (cùng thuật toán Anki-li
 | `swr.js`       | SWR        | 300    |
 | `fer.js`       | FER        | 287    |
 | `swt.js`       | SWT        | 332    |
-| `enw.js`       | ENW493c    | 101    |
 
 Thêm môn mới: khai báo trong `SUBJECTS` + tạo `banks/{id}.js` + `questionCount` trong SUBJECTS.
 
