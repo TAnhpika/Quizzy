@@ -1861,6 +1861,18 @@
             // COURSES = môn; SUBJECTS = từng đề/bank — tiến độ lưu theo subjectId
             // =============================================================================
             const COURSES = {
+                lsd: {
+                    id: "lsd",
+                    name: "LSD",
+                    subtitle: "Lịch sử Đảng Cộng sản Việt Nam",
+                    icon: "fa-landmark",
+                    iconColor: "text-rose-500",
+                    cardBorder: "border-rose-200",
+                    cardHover: "hover:border-rose-300",
+                    cardIconBg: "bg-rose-50",
+                    cardIconColor: "text-rose-500",
+                    bankIds: ["lsd"],
+                },
                 swt: {
                     id: "swt",
                     name: "SWT",
@@ -1946,6 +1958,21 @@
                     cardIconBg: "bg-amber-50",
                     cardIconColor: "text-amber-500",
                     questionCount: 332,
+                    keywordsEnabled: true,
+                },
+                lsd: {
+                    id: "lsd",
+                    name: "LSD",
+                    titleLines: ["ĐƯỜNG LÊN ĐỈNH", "LỊCH SỬ ĐẢNG"],
+                    icon: "fa-landmark",
+                    iconColor: "text-rose-500",
+                    borderColor: "border-rose-50",
+                    gradient: "from-rose-600 via-red-500 to-orange-500",
+                    cardBorder: "border-rose-200",
+                    cardHover: "hover:border-rose-300",
+                    cardIconBg: "bg-rose-50",
+                    cardIconColor: "text-rose-500",
+                    questionCount: 300,
                     keywordsEnabled: true,
                 },
             };
