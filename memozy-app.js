@@ -44,7 +44,7 @@
     let memozyMode = null; // "leaf" | "due"
     let memozyStudyTitle = "";
     let memozyAutoplay = localStorage.getItem("memozy_autoplay") === "1";
-    let memozyAutoHard = localStorage.getItem("memozy_auto_hard") === "1";
+    let memozyAutoHard = localStorage.getItem("memozy_auto_hard") !== "0";
     let memozyInitialCount = 0;
     let memozyAnswered = false;
     let memozyAwaitContinue = false;

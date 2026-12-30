@@ -13,7 +13,7 @@ Quiz là ứng dụng web ôn tập trắc nghiệm dành cho sinh viên, hỗ t
 
 | Nhóm tính năng              | Mô tả ngắn                                      |
 | --------------------------- | ------------------------------------------------- |
-| Chọn môn & ngân hàng câu hỏi | SWR (SWR302)                              |
+| Chọn môn & ngân hàng câu hỏi | LSD (Lịch sử Đảng)                        |
 | Học theo nhóm (Campaign)    | Chia bank thành chặng 20 câu, theo dõi % lần làm |
 | Thi thử (Exam)              | 50 câu ngẫu nhiên, chấm thang 10, có đếm thời gian |
 | Ôn lại (Review)             | Luyện câu đã bookmark; đúng → chuyển sang Đã Ôn   |
@@ -74,9 +74,6 @@ Hệ thống không có đăng nhập tài khoản truyền thống. Một ngư�
 
 | courseId | Môn | subjectId |
 | -------- | --- | --------- |
-| `swr`    | SWR | `swr` (300 câu) |
-| `fer`    | FER | `fer` (287 câu) |
-| `swt`    | SWT | `swt` (332 câu) |
 | `lsd`    | Lịch sử Đảng | `lsd` (300 câu) |
 
 ---

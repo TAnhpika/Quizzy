@@ -1873,93 +1873,9 @@
                     cardIconColor: "text-rose-500",
                     bankIds: ["lsd"],
                 },
-                swt: {
-                    id: "swt",
-                    name: "SWT",
-                    subtitle: "Software Testing",
-                    icon: "fa-vial",
-                    iconColor: "text-amber-500",
-                    cardBorder: "border-amber-200",
-                    cardHover: "hover:border-amber-300",
-                    cardIconBg: "bg-amber-50",
-                    cardIconColor: "text-amber-500",
-                    bankIds: ["swt"],
-                    hidden: true,
-                },
-                swr: {
-                    id: "swr",
-                    name: "SWR",
-                    subtitle: "Software Requirements · SWR302",
-                    icon: "fa-diagram-project",
-                    iconColor: "text-violet-500",
-                    cardBorder: "border-violet-200",
-                    cardHover: "hover:border-violet-300",
-                    cardIconBg: "bg-violet-50",
-                    cardIconColor: "text-violet-500",
-                    bankIds: ["swr"],
-                    hidden: true,
-                },
-                fer: {
-                    id: "fer",
-                    name: "FER",
-                    subtitle: "Frontend · React",
-                    icon: "fa-react",
-                    iconColor: "text-cyan-500",
-                    cardBorder: "border-cyan-200",
-                    cardHover: "hover:border-cyan-300",
-                    cardIconBg: "bg-cyan-50",
-                    cardIconColor: "text-cyan-500",
-                    bankIds: ["fer"],
-                    hidden: true,
-                },
             };
 
             const SUBJECTS = {
-                swr: {
-                    id: "swr",
-                    name: "SWR",
-                    titleLines: ["ĐƯỜNG LÊN ĐỈNH", "SWR302"],
-                    icon: "fa-diagram-project",
-                    iconColor: "text-violet-500",
-                    borderColor: "border-violet-50",
-                    gradient: "from-violet-600 via-purple-500 to-fuchsia-500",
-                    cardBorder: "border-violet-200",
-                    cardHover: "hover:border-violet-300",
-                    cardIconBg: "bg-violet-50",
-                    cardIconColor: "text-violet-500",
-                    questionCount: 300,
-                    keywordsEnabled: true,
-                },
-                fer: {
-                    id: "fer",
-                    name: "FER",
-                    titleLines: ["ĐƯỜNG LÊN ĐỈNH", "FER"],
-                    icon: "fa-react",
-                    iconColor: "text-cyan-500",
-                    borderColor: "border-cyan-50",
-                    gradient: "from-cyan-600 via-sky-500 to-teal-500",
-                    cardBorder: "border-cyan-200",
-                    cardHover: "hover:border-cyan-300",
-                    cardIconBg: "bg-cyan-50",
-                    cardIconColor: "text-cyan-500",
-                    questionCount: 287,
-                    keywordsEnabled: true,
-                },
-                swt: {
-                    id: "swt",
-                    name: "SWT",
-                    titleLines: ["ĐƯỜNG LÊN ĐỈNH", "SWT"],
-                    icon: "fa-vial",
-                    iconColor: "text-amber-500",
-                    borderColor: "border-amber-50",
-                    gradient: "from-amber-600 via-orange-500 to-yellow-500",
-                    cardBorder: "border-amber-200",
-                    cardHover: "hover:border-amber-300",
-                    cardIconBg: "bg-amber-50",
-                    cardIconColor: "text-amber-500",
-                    questionCount: 332,
-                    keywordsEnabled: true,
-                },
                 lsd: {
                     id: "lsd",
                     name: "LSD",
@@ -2922,7 +2838,7 @@
             let flashcardAwaitContinue = false;
             /** Grade khi bấm Tiếp tục: easy (đúng) hoặc hard (Repeat + sai/peek) */
             let flashcardContinueGrade = "easy";
-            let flashcardAutoHard = localStorage.getItem("quiz_flashcard_auto_hard") === "1";
+            let flashcardAutoHard = localStorage.getItem("quiz_flashcard_auto_hard") !== "0";
             const FLASHCARD_REINSERT = { again: 2, hard: 4, good: 8 };
             const GRADE_SHORTCUT_KEYS = ["again", "hard", "good", "easy"];
 

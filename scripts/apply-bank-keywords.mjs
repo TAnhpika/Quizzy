@@ -17,7 +17,6 @@ const BANK_PATH = path.join(__dirname, "..", "banks", `${bankId}.js`);
 const KEYWORDS_PATH = path.join(__dirname, `${bankId}-keywords.json`);
 
 const BANK_HEADERS = {
-    swr: (n) => `/** Ngân hàng câu hỏi: SWR (${n} câu) — load on demand */`,
     lsd: (n) => `/** Ngân hàng câu hỏi: Lịch sử Đảng (${n} câu) — load on demand */`,
 };
 
